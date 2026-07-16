@@ -1,4 +1,11 @@
-# WCBOT
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10+-blue?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-ReAct%20Agent-purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-FAISS%20%2B%201664%20docs-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLM-GPT--4o--mini-orange?style=for-the-badge&logo=openai" />
+</p>
+
+<h1 align="center">⚽ WCBOT — World Cup 2026 AI Chatbot</h1>
 
 AI-powered World Cup 2026 chatbot that answers historical questions, predicts match outcomes, and simulates the full 104-match tournament bracket.
 
