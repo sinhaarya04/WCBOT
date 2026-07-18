@@ -9,7 +9,7 @@
 
 AI-powered World Cup 2026 chatbot that answers historical questions, predicts match outcomes, and simulates the full 104-match tournament bracket.
 
-Built for the **GenAI Hackathon (June 2026)** by Arzu Malkoch.
+Built for the **GenAI Hackathon (June 2026)** by Aryan Sinha.
 
 ---
 
