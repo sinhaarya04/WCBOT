@@ -47,6 +47,24 @@ Historical Data (1,664 documents)
 
 ---
 
+## Enhanced Group-Stage Predictions (o3)
+
+A second, non-agent pipeline predicts all 72 group-stage scorelines with OpenAI `o3`:
+
+1. `src/feature_engine.py` builds a statistical profile for each of the 48 teams from the historical CSVs (recent form, scoring profile, xG efficiency, tournament pedigree, group context) and head-to-head records. Profiles are cached in `data/team_profiles.json`.
+2. `src/team_researcher.py` asks `o3` for a scouting report on each team's 2025-26 status (squad, injuries, form), cached per team in `data/team_research_cache/` for 24 hours.
+3. `src/enhanced_predict.py` combines both into a prompt per match, caches each answer in `data/prediction_cache/`, and writes `data/enhanced_predictions.json`.
+
+```bash
+python -m src.feature_engine            # rebuild team_profiles.json
+python -m src.enhanced_predict --test 3 # predict 3 matches
+python -m src.enhanced_predict          # all 72 (add --force to ignore caches)
+```
+
+Requires `OPENAI_API_KEY`. The research and prediction caches are generated output and are not committed.
+
+---
+
 ## Data Sources
 
 | Source | Records | Coverage |
@@ -72,6 +90,9 @@ WCBOT/
 │   ├── agent.py                # LangGraph ReAct agent
 │   ├── bracket_generator.py    # 104-match bracket simulator
 │   ├── chains.py               # RAG + prediction LLM chains
+│   ├── enhanced_predict.py     # o3 group-stage predictor (profiles + scouting)
+│   ├── feature_engine.py       # Per-team statistical profiles and head-to-head
+│   ├── team_researcher.py      # o3 scouting reports per team (cached)
 │   ├── ingest.py               # Data ingestion pipeline
 │   ├── tools.py                # Agent tools (search, predict, h2h, profile)
 │   └── vectorstore.py          # FAISS vector store wrapper
@@ -79,6 +100,7 @@ WCBOT/
 │   ├── matches_1930_2022.csv   # Historical WC matches
 │   ├── world_cup.csv           # WC tournament summaries
 │   ├── euro_summary.csv        # Euro tournament summaries
+│   ├── team_profiles.json      # Cached feature_engine output (48 teams)
 │   ├── euro/                   # Euro match data (2016-2024)
 │   └── nations/                # Nations League (2023-2025)
 ├── matches.json                # WC 2026 fixtures

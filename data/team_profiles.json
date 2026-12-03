@@ -1,0 +1,2902 @@
+{
+  "Mexico": {
+    "name": "Mexico",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "6W 3D 6L",
+      "win_rate": 0.4,
+      "unbeaten_rate": 0.6,
+      "goals_scored_avg": 0.93,
+      "goals_conceded_avg": 1.13,
+      "clean_sheet_rate": 0.33,
+      "form_string": "LLDLW",
+      "last_match_date": "2022-11-30"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 60,
+      "avg_goals_scored": 1.03,
+      "avg_goals_conceded": 1.68,
+      "avg_goal_diff": -0.65,
+      "max_scored": 4,
+      "max_conceded": 6
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 7,
+      "avg_xg_for": 1.23,
+      "avg_xg_against": 1.39,
+      "xg_overperformance": -0.51,
+      "clinical_rating": 0.58
+    },
+    "pedigree": {
+      "wc_appearances": 17,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Final",
+      "recent_wc": "2018: Group stage, 2022: Group stage",
+      "years": [
+        2006,
+        2010,
+        2014,
+        2018,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 14,
+      "pot": 1,
+      "group": "A",
+      "group_position": 1,
+      "opponents": [
+        "South Africa",
+        "South Korea",
+        "Czechia"
+      ],
+      "group_avg_seed": 27.5,
+      "is_host": true,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 60,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "South Africa": {
+    "name": "South Africa",
+    "recent_form": {
+      "available": true,
+      "matches": 9,
+      "record": "2W 4D 3L",
+      "win_rate": 0.222,
+      "unbeaten_rate": 0.667,
+      "goals_scored_avg": 1.22,
+      "goals_conceded_avg": 1.78,
+      "clean_sheet_rate": 0.11,
+      "form_string": "WLDLW",
+      "last_match_date": "2010-06-22"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 9,
+      "avg_goals_scored": 1.22,
+      "avg_goals_conceded": 1.78,
+      "avg_goal_diff": -0.56,
+      "max_scored": 2,
+      "max_conceded": 3
+    },
+    "xg": {
+      "available": false
+    },
+    "pedigree": {
+      "wc_appearances": 3,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Group stage",
+      "recent_wc": "Did not participate in 2018/2022",
+      "years": [
+        1998,
+        2002,
+        2010
+      ]
+    },
+    "group_context": {
+      "seed": 40,
+      "pot": 3,
+      "group": "A",
+      "group_position": 2,
+      "opponents": [
+        "Mexico",
+        "South Korea",
+        "Czechia"
+      ],
+      "group_avg_seed": 27.5,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 9,
+      "has_recent_form": true,
+      "has_xg": false
+    }
+  },
+  "South Korea": {
+    "name": "South Korea",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "3W 3D 9L",
+      "win_rate": 0.2,
+      "unbeaten_rate": 0.4,
+      "goals_scored_avg": 1.13,
+      "goals_conceded_avg": 1.8,
+      "clean_sheet_rate": 0.2,
+      "form_string": "WDLWL",
+      "last_match_date": "2022-12-05"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 38,
+      "avg_goals_scored": 1.03,
+      "avg_goals_conceded": 2.05,
+      "avg_goal_diff": -1.03,
+      "max_scored": 2,
+      "max_conceded": 9
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 7,
+      "avg_xg_for": 1.07,
+      "avg_xg_against": 2.0,
+      "xg_overperformance": 0.07,
+      "clinical_rating": 1.07
+    },
+    "pedigree": {
+      "wc_appearances": 11,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Final",
+      "recent_wc": "2018: Group stage, 2022: Group stage",
+      "years": [
+        2006,
+        2010,
+        2014,
+        2018,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 23,
+      "pot": 2,
+      "group": "A",
+      "group_position": 3,
+      "opponents": [
+        "Mexico",
+        "South Africa",
+        "Czechia"
+      ],
+      "group_avg_seed": 27.5,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 38,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "Czechia": {
+    "name": "Czechia",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "4W 4D 7L",
+      "win_rate": 0.267,
+      "unbeaten_rate": 0.533,
+      "goals_scored_avg": 1.13,
+      "goals_conceded_avg": 1.73,
+      "clean_sheet_rate": 0.13,
+      "form_string": "WWDDW",
+      "last_match_date": "2024-11-19"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 56,
+      "avg_goals_scored": 1.29,
+      "avg_goals_conceded": 1.5,
+      "avg_goal_diff": -0.21,
+      "max_scored": 6,
+      "max_conceded": 5
+    },
+    "xg": {
+      "available": false
+    },
+    "pedigree": {
+      "wc_appearances": 9,
+      "wc_titles": 0,
+      "wc_finals": 2,
+      "wc_best_round": "Final",
+      "recent_wc": "Did not participate in 2018/2022",
+      "years": [
+        1962,
+        1970,
+        1982,
+        1990,
+        2006
+      ]
+    },
+    "group_context": {
+      "seed": 33,
+      "pot": 4,
+      "group": "A",
+      "group_position": 4,
+      "opponents": [
+        "Mexico",
+        "South Africa",
+        "South Korea"
+      ],
+      "group_avg_seed": 27.5,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 56,
+      "has_recent_form": true,
+      "has_xg": false
+    }
+  },
+  "Canada": {
+    "name": "Canada",
+    "recent_form": {
+      "available": true,
+      "matches": 6,
+      "record": "0W 0D 6L",
+      "win_rate": 0.0,
+      "unbeaten_rate": 0.0,
+      "goals_scored_avg": 0.33,
+      "goals_conceded_avg": 2.0,
+      "clean_sheet_rate": 0.0,
+      "form_string": "LLLLL",
+      "last_match_date": "2022-12-01"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 6,
+      "avg_goals_scored": 0.33,
+      "avg_goals_conceded": 2.0,
+      "avg_goal_diff": -1.67,
+      "max_scored": 1,
+      "max_conceded": 4
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 3,
+      "avg_xg_for": 1.4,
+      "avg_xg_against": 1.3,
+      "xg_overperformance": -0.73,
+      "clinical_rating": 0.48
+    },
+    "pedigree": {
+      "wc_appearances": 2,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Group stage",
+      "recent_wc": "2022: Group stage",
+      "years": [
+        1986,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 27,
+      "pot": 1,
+      "group": "B",
+      "group_position": 1,
+      "opponents": [
+        "Bosnia and Herzegovina",
+        "Qatar",
+        "Switzerland"
+      ],
+      "group_avg_seed": 31.5,
+      "is_host": true,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 6,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "Bosnia and Herzegovina": {
+    "name": "Bosnia and Herzegovina",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "4W 4D 7L",
+      "win_rate": 0.267,
+      "unbeaten_rate": 0.533,
+      "goals_scored_avg": 1.07,
+      "goals_conceded_avg": 1.93,
+      "clean_sheet_rate": 0.2,
+      "form_string": "DLLLD",
+      "last_match_date": "2024-11-19"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 15,
+      "avg_goals_scored": 1.07,
+      "avg_goals_conceded": 1.93,
+      "avg_goal_diff": -0.87,
+      "max_scored": 3,
+      "max_conceded": 7
+    },
+    "xg": {
+      "available": false
+    },
+    "pedigree": {
+      "wc_appearances": 1,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Group stage",
+      "recent_wc": "Did not participate in 2018/2022",
+      "years": [
+        2014
+      ]
+    },
+    "group_context": {
+      "seed": 43,
+      "pot": 4,
+      "group": "B",
+      "group_position": 2,
+      "opponents": [
+        "Canada",
+        "Qatar",
+        "Switzerland"
+      ],
+      "group_avg_seed": 31.5,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 15,
+      "has_recent_form": true,
+      "has_xg": false
+    }
+  },
+  "Qatar": {
+    "name": "Qatar",
+    "recent_form": {
+      "available": true,
+      "matches": 3,
+      "record": "0W 0D 3L",
+      "win_rate": 0.0,
+      "unbeaten_rate": 0.0,
+      "goals_scored_avg": 0.33,
+      "goals_conceded_avg": 2.33,
+      "clean_sheet_rate": 0.0,
+      "form_string": "LLL",
+      "last_match_date": "2022-11-29"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 3,
+      "avg_goals_scored": 0.33,
+      "avg_goals_conceded": 2.33,
+      "avg_goal_diff": -2.0,
+      "max_scored": 1,
+      "max_conceded": 3
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 3,
+      "avg_xg_for": 0.47,
+      "avg_xg_against": 1.2,
+      "xg_overperformance": -0.13,
+      "clinical_rating": 0.71
+    },
+    "pedigree": {
+      "wc_appearances": 1,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Group stage",
+      "recent_wc": "2022: Group stage",
+      "years": [
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 38,
+      "pot": 3,
+      "group": "B",
+      "group_position": 3,
+      "opponents": [
+        "Canada",
+        "Bosnia and Herzegovina",
+        "Switzerland"
+      ],
+      "group_avg_seed": 31.5,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 3,
+      "has_recent_form": false,
+      "has_xg": true
+    }
+  },
+  "Switzerland": {
+    "name": "Switzerland",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "4W 5D 6L",
+      "win_rate": 0.267,
+      "unbeaten_rate": 0.6,
+      "goals_scored_avg": 1.27,
+      "goals_conceded_avg": 1.8,
+      "clean_sheet_rate": 0.13,
+      "form_string": "LLDDL",
+      "last_match_date": "2024-11-18"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 67,
+      "avg_goals_scored": 1.28,
+      "avg_goals_conceded": 1.66,
+      "avg_goal_diff": -0.37,
+      "max_scored": 5,
+      "max_conceded": 7
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 8,
+      "avg_xg_for": 1.34,
+      "avg_xg_against": 1.48,
+      "xg_overperformance": -0.09,
+      "clinical_rating": 0.93
+    },
+    "pedigree": {
+      "wc_appearances": 12,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Final",
+      "recent_wc": "2018: Group stage, 2022: Group stage",
+      "years": [
+        2006,
+        2010,
+        2014,
+        2018,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 18,
+      "pot": 2,
+      "group": "B",
+      "group_position": 4,
+      "opponents": [
+        "Canada",
+        "Bosnia and Herzegovina",
+        "Qatar"
+      ],
+      "group_avg_seed": 31.5,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 67,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "Brazil": {
+    "name": "Brazil",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "8W 3D 4L",
+      "win_rate": 0.533,
+      "unbeaten_rate": 0.733,
+      "goals_scored_avg": 1.6,
+      "goals_conceded_avg": 1.27,
+      "clean_sheet_rate": 0.33,
+      "form_string": "WWLWD",
+      "last_match_date": "2022-12-09"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 114,
+      "avg_goals_scored": 2.08,
+      "avg_goals_conceded": 0.95,
+      "avg_goal_diff": 1.13,
+      "max_scored": 7,
+      "max_conceded": 7
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 10,
+      "avg_xg_for": 2.37,
+      "avg_xg_against": 0.51,
+      "xg_overperformance": -0.77,
+      "clinical_rating": 0.68
+    },
+    "pedigree": {
+      "wc_appearances": 22,
+      "wc_titles": 5,
+      "wc_finals": 7,
+      "wc_best_round": "Final",
+      "recent_wc": "2018: Group stage, 2022: Group stage",
+      "years": [
+        2006,
+        2010,
+        2014,
+        2018,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 6,
+      "pot": 1,
+      "group": "C",
+      "group_position": 1,
+      "opponents": [
+        "Morocco",
+        "Haiti",
+        "Scotland"
+      ],
+      "group_avg_seed": 23.2,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 114,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "Morocco": {
+    "name": "Morocco",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "4W 4D 7L",
+      "win_rate": 0.267,
+      "unbeaten_rate": 0.533,
+      "goals_scored_avg": 1.0,
+      "goals_conceded_avg": 1.2,
+      "clean_sheet_rate": 0.33,
+      "form_string": "WDWLL",
+      "last_match_date": "2022-12-17"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 23,
+      "avg_goals_scored": 0.87,
+      "avg_goals_conceded": 1.17,
+      "avg_goal_diff": -0.3,
+      "max_scored": 3,
+      "max_conceded": 3
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 10,
+      "avg_xg_for": 0.94,
+      "avg_xg_against": 1.26,
+      "xg_overperformance": -0.14,
+      "clinical_rating": 0.85
+    },
+    "pedigree": {
+      "wc_appearances": 6,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Final",
+      "recent_wc": "2018: Group stage, 2022: Group stage",
+      "years": [
+        1986,
+        1994,
+        1998,
+        2018,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 8,
+      "pot": 2,
+      "group": "C",
+      "group_position": 2,
+      "opponents": [
+        "Brazil",
+        "Haiti",
+        "Scotland"
+      ],
+      "group_avg_seed": 23.2,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 23,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "Haiti": {
+    "name": "Haiti",
+    "recent_form": {
+      "available": true,
+      "matches": 3,
+      "record": "0W 0D 3L",
+      "win_rate": 0.0,
+      "unbeaten_rate": 0.0,
+      "goals_scored_avg": 0.67,
+      "goals_conceded_avg": 4.67,
+      "clean_sheet_rate": 0.0,
+      "form_string": "LLL",
+      "last_match_date": "1974-06-23"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 3,
+      "avg_goals_scored": 0.67,
+      "avg_goals_conceded": 4.67,
+      "avg_goal_diff": -4.0,
+      "max_scored": 1,
+      "max_conceded": 7
+    },
+    "xg": {
+      "available": false
+    },
+    "pedigree": {
+      "wc_appearances": 1,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Never qualified",
+      "recent_wc": "Did not participate in 2018/2022",
+      "years": [
+        1974
+      ]
+    },
+    "group_context": {
+      "seed": 45,
+      "pot": 4,
+      "group": "C",
+      "group_position": 3,
+      "opponents": [
+        "Brazil",
+        "Morocco",
+        "Scotland"
+      ],
+      "group_avg_seed": 23.2,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 3,
+      "has_recent_form": false,
+      "has_xg": false
+    }
+  },
+  "Scotland": {
+    "name": "Scotland",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "6W 3D 6L",
+      "win_rate": 0.4,
+      "unbeaten_rate": 0.6,
+      "goals_scored_avg": 1.27,
+      "goals_conceded_avg": 1.33,
+      "clean_sheet_rate": 0.33,
+      "form_string": "DWWWL",
+      "last_match_date": "2025-03-23"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 43,
+      "avg_goals_scored": 1.09,
+      "avg_goals_conceded": 1.6,
+      "avg_goal_diff": -0.51,
+      "max_scored": 5,
+      "max_conceded": 7
+    },
+    "xg": {
+      "available": false
+    },
+    "pedigree": {
+      "wc_appearances": 8,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Group stage",
+      "recent_wc": "Did not participate in 2018/2022",
+      "years": [
+        1978,
+        1982,
+        1986,
+        1990,
+        1998
+      ]
+    },
+    "group_context": {
+      "seed": 34,
+      "pot": 3,
+      "group": "C",
+      "group_position": 4,
+      "opponents": [
+        "Brazil",
+        "Morocco",
+        "Haiti"
+      ],
+      "group_avg_seed": 23.2,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 43,
+      "has_recent_form": true,
+      "has_xg": false
+    }
+  },
+  "USA": {
+    "name": "USA",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "3W 6D 6L",
+      "win_rate": 0.2,
+      "unbeaten_rate": 0.6,
+      "goals_scored_avg": 1.0,
+      "goals_conceded_avg": 1.4,
+      "clean_sheet_rate": 0.2,
+      "form_string": "LDDWL",
+      "last_match_date": "2022-12-03"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 37,
+      "avg_goals_scored": 1.08,
+      "avg_goals_conceded": 1.78,
+      "avg_goal_diff": -0.7,
+      "max_scored": 3,
+      "max_conceded": 7
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 4,
+      "avg_xg_for": 1.02,
+      "avg_xg_against": 1.1,
+      "xg_overperformance": -0.27,
+      "clinical_rating": 0.73
+    },
+    "pedigree": {
+      "wc_appearances": 11,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Final",
+      "recent_wc": "2022: Group stage",
+      "years": [
+        2002,
+        2006,
+        2010,
+        2014,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 15,
+      "pot": 1,
+      "group": "D",
+      "group_position": 1,
+      "opponents": [
+        "Paraguay",
+        "Australia",
+        "T\u00fcrkiye"
+      ],
+      "group_avg_seed": 22.8,
+      "is_host": true,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 37,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "Paraguay": {
+    "name": "Paraguay",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "4W 5D 6L",
+      "win_rate": 0.267,
+      "unbeaten_rate": 0.6,
+      "goals_scored_avg": 0.93,
+      "goals_conceded_avg": 0.87,
+      "clean_sheet_rate": 0.33,
+      "form_string": "DWDDL",
+      "last_match_date": "2010-07-03"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 27,
+      "avg_goals_scored": 1.11,
+      "avg_goals_conceded": 1.41,
+      "avg_goal_diff": -0.3,
+      "max_scored": 3,
+      "max_conceded": 7
+    },
+    "xg": {
+      "available": false
+    },
+    "pedigree": {
+      "wc_appearances": 8,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Final",
+      "recent_wc": "Did not participate in 2018/2022",
+      "years": [
+        1986,
+        1998,
+        2002,
+        2006,
+        2010
+      ]
+    },
+    "group_context": {
+      "seed": 32,
+      "pot": 3,
+      "group": "D",
+      "group_position": 2,
+      "opponents": [
+        "USA",
+        "Australia",
+        "T\u00fcrkiye"
+      ],
+      "group_avg_seed": 22.8,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 27,
+      "has_recent_form": true,
+      "has_xg": false
+    }
+  },
+  "Australia": {
+    "name": "Australia",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "3W 3D 9L",
+      "win_rate": 0.2,
+      "unbeaten_rate": 0.4,
+      "goals_scored_avg": 0.93,
+      "goals_conceded_avg": 1.93,
+      "clean_sheet_rate": 0.13,
+      "form_string": "LLWWL",
+      "last_match_date": "2022-12-03"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 20,
+      "avg_goals_scored": 0.85,
+      "avg_goals_conceded": 1.85,
+      "avg_goal_diff": -1.0,
+      "max_scored": 3,
+      "max_conceded": 4
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 7,
+      "avg_xg_for": 0.79,
+      "avg_xg_against": 1.34,
+      "xg_overperformance": 0.07,
+      "clinical_rating": 1.09
+    },
+    "pedigree": {
+      "wc_appearances": 6,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Round of 16",
+      "recent_wc": "2018: Group stage, 2022: Group stage",
+      "years": [
+        2006,
+        2010,
+        2014,
+        2018,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 24,
+      "pot": 2,
+      "group": "D",
+      "group_position": 3,
+      "opponents": [
+        "USA",
+        "Paraguay",
+        "T\u00fcrkiye"
+      ],
+      "group_avg_seed": 22.8,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 20,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "T\u00fcrkiye": {
+    "name": "T\u00fcrkiye",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "8W 3D 4L",
+      "win_rate": 0.533,
+      "unbeaten_rate": 0.733,
+      "goals_scored_avg": 1.8,
+      "goals_conceded_avg": 1.33,
+      "clean_sheet_rate": 0.27,
+      "form_string": "WDLWW",
+      "last_match_date": "2025-03-23"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 35,
+      "avg_goals_scored": 1.83,
+      "avg_goals_conceded": 1.4,
+      "avg_goal_diff": 0.43,
+      "max_scored": 7,
+      "max_conceded": 7
+    },
+    "xg": {
+      "available": false
+    },
+    "pedigree": {
+      "wc_appearances": 2,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Final",
+      "recent_wc": "Did not participate in 2018/2022",
+      "years": [
+        1954,
+        2002
+      ]
+    },
+    "group_context": {
+      "seed": 20,
+      "pot": 4,
+      "group": "D",
+      "group_position": 4,
+      "opponents": [
+        "USA",
+        "Paraguay",
+        "Australia"
+      ],
+      "group_avg_seed": 22.8,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 35,
+      "has_recent_form": true,
+      "has_xg": false
+    }
+  },
+  "Germany": {
+    "name": "Germany",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "8W 5D 2L",
+      "win_rate": 0.533,
+      "unbeaten_rate": 0.867,
+      "goals_scored_avg": 2.33,
+      "goals_conceded_avg": 1.0,
+      "clean_sheet_rate": 0.33,
+      "form_string": "DWDLL",
+      "last_match_date": "2025-06-08"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 87,
+      "avg_goals_scored": 2.13,
+      "avg_goals_conceded": 1.16,
+      "avg_goal_diff": 0.97,
+      "max_scored": 8,
+      "max_conceded": 8
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 6,
+      "avg_xg_for": 2.6,
+      "avg_xg_against": 1.22,
+      "xg_overperformance": -1.27,
+      "clinical_rating": 0.51
+    },
+    "pedigree": {
+      "wc_appearances": 11,
+      "wc_titles": 2,
+      "wc_finals": 3,
+      "wc_best_round": "Final",
+      "recent_wc": "2018: Group stage, 2022: Group stage",
+      "years": [
+        2006,
+        2010,
+        2014,
+        2018,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 10,
+      "pot": 1,
+      "group": "E",
+      "group_position": 1,
+      "opponents": [
+        "Cura\u00e7ao",
+        "Ivory Coast",
+        "Ecuador"
+      ],
+      "group_avg_seed": 27.0,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 87,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "Cura\u00e7ao": {
+    "name": "Cura\u00e7ao",
+    "recent_form": {
+      "available": false
+    },
+    "scoring": {
+      "available": false
+    },
+    "xg": {
+      "available": false
+    },
+    "pedigree": {
+      "wc_appearances": 0,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Never qualified",
+      "recent_wc": "Did not participate in 2018/2022",
+      "years": []
+    },
+    "group_context": {
+      "seed": 47,
+      "pot": 4,
+      "group": "E",
+      "group_position": 2,
+      "opponents": [
+        "Germany",
+        "Ivory Coast",
+        "Ecuador"
+      ],
+      "group_avg_seed": 27.0,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 0,
+      "has_recent_form": false,
+      "has_xg": false
+    }
+  },
+  "Ivory Coast": {
+    "name": "Ivory Coast",
+    "recent_form": {
+      "available": true,
+      "matches": 9,
+      "record": "3W 1D 5L",
+      "win_rate": 0.333,
+      "unbeaten_rate": 0.444,
+      "goals_scored_avg": 1.44,
+      "goals_conceded_avg": 1.56,
+      "clean_sheet_rate": 0.22,
+      "form_string": "LWWLL",
+      "last_match_date": "2014-06-24"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 9,
+      "avg_goals_scored": 1.44,
+      "avg_goals_conceded": 1.56,
+      "avg_goal_diff": -0.11,
+      "max_scored": 3,
+      "max_conceded": 3
+    },
+    "xg": {
+      "available": false
+    },
+    "pedigree": {
+      "wc_appearances": 3,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Group stage",
+      "recent_wc": "Did not participate in 2018/2022",
+      "years": [
+        2006,
+        2010,
+        2014
+      ]
+    },
+    "group_context": {
+      "seed": 30,
+      "pot": 3,
+      "group": "E",
+      "group_position": 3,
+      "opponents": [
+        "Germany",
+        "Cura\u00e7ao",
+        "Ecuador"
+      ],
+      "group_avg_seed": 27.0,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 9,
+      "has_recent_form": true,
+      "has_xg": false
+    }
+  },
+  "Ecuador": {
+    "name": "Ecuador",
+    "recent_form": {
+      "available": true,
+      "matches": 13,
+      "record": "5W 2D 6L",
+      "win_rate": 0.385,
+      "unbeaten_rate": 0.538,
+      "goals_scored_avg": 1.08,
+      "goals_conceded_avg": 1.08,
+      "clean_sheet_rate": 0.38,
+      "form_string": "WDWDL",
+      "last_match_date": "2022-11-29"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 13,
+      "avg_goals_scored": 1.08,
+      "avg_goals_conceded": 1.08,
+      "avg_goal_diff": 0.0,
+      "max_scored": 3,
+      "max_conceded": 3
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 3,
+      "avg_xg_for": 1.27,
+      "avg_xg_against": 0.83,
+      "xg_overperformance": 0.07,
+      "clinical_rating": 1.05
+    },
+    "pedigree": {
+      "wc_appearances": 4,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Round of 16",
+      "recent_wc": "2022: Group stage",
+      "years": [
+        2002,
+        2006,
+        2014,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 21,
+      "pot": 2,
+      "group": "E",
+      "group_position": 4,
+      "opponents": [
+        "Germany",
+        "Cura\u00e7ao",
+        "Ivory Coast"
+      ],
+      "group_avg_seed": 27.0,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 13,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "Netherlands": {
+    "name": "Netherlands",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "5W 6D 4L",
+      "win_rate": 0.333,
+      "unbeaten_rate": 0.733,
+      "goals_scored_avg": 1.93,
+      "goals_conceded_avg": 1.4,
+      "clean_sheet_rate": 0.2,
+      "form_string": "LWDDD",
+      "last_match_date": "2025-03-23"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 81,
+      "avg_goals_scored": 1.84,
+      "avg_goals_conceded": 1.05,
+      "avg_goal_diff": 0.79,
+      "max_scored": 5,
+      "max_conceded": 3
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 5,
+      "avg_xg_for": 0.94,
+      "avg_xg_against": 1.22,
+      "xg_overperformance": 1.06,
+      "clinical_rating": 2.13
+    },
+    "pedigree": {
+      "wc_appearances": 11,
+      "wc_titles": 0,
+      "wc_finals": 3,
+      "wc_best_round": "Final",
+      "recent_wc": "2022: Group stage",
+      "years": [
+        1998,
+        2006,
+        2010,
+        2014,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 7,
+      "pot": 1,
+      "group": "F",
+      "group_position": 1,
+      "opponents": [
+        "Japan",
+        "Sweden",
+        "Tunisia"
+      ],
+      "group_avg_seed": 22.5,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 81,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "Japan": {
+    "name": "Japan",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "5W 4D 6L",
+      "win_rate": 0.333,
+      "unbeaten_rate": 0.6,
+      "goals_scored_avg": 1.13,
+      "goals_conceded_avg": 1.27,
+      "clean_sheet_rate": 0.2,
+      "form_string": "LWLWD",
+      "last_match_date": "2022-12-05"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 25,
+      "avg_goals_scored": 1.0,
+      "avg_goals_conceded": 1.32,
+      "avg_goal_diff": -0.32,
+      "max_scored": 3,
+      "max_conceded": 4
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 8,
+      "avg_xg_for": 1.16,
+      "avg_xg_against": 1.49,
+      "xg_overperformance": 0.21,
+      "clinical_rating": 1.18
+    },
+    "pedigree": {
+      "wc_appearances": 7,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Round of 16",
+      "recent_wc": "2018: Group stage, 2022: Group stage",
+      "years": [
+        2006,
+        2010,
+        2014,
+        2018,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 17,
+      "pot": 2,
+      "group": "F",
+      "group_position": 2,
+      "opponents": [
+        "Netherlands",
+        "Sweden",
+        "Tunisia"
+      ],
+      "group_avg_seed": 22.5,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 25,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "Sweden": {
+    "name": "Sweden",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "8W 3D 4L",
+      "win_rate": 0.533,
+      "unbeaten_rate": 0.733,
+      "goals_scored_avg": 2.07,
+      "goals_conceded_avg": 1.2,
+      "clean_sheet_rate": 0.33,
+      "form_string": "WDWWW",
+      "last_match_date": "2024-11-19"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 70,
+      "avg_goals_scored": 1.6,
+      "avg_goals_conceded": 1.34,
+      "avg_goal_diff": 0.26,
+      "max_scored": 8,
+      "max_conceded": 7
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 5,
+      "avg_xg_for": 1.48,
+      "avg_xg_against": 0.96,
+      "xg_overperformance": -0.28,
+      "clinical_rating": 0.81
+    },
+    "pedigree": {
+      "wc_appearances": 12,
+      "wc_titles": 0,
+      "wc_finals": 1,
+      "wc_best_round": "Final",
+      "recent_wc": "2018: Group stage",
+      "years": [
+        1990,
+        1994,
+        2002,
+        2006,
+        2018
+      ]
+    },
+    "group_context": {
+      "seed": 31,
+      "pot": 4,
+      "group": "F",
+      "group_position": 3,
+      "opponents": [
+        "Netherlands",
+        "Japan",
+        "Tunisia"
+      ],
+      "group_avg_seed": 22.5,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 70,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "Tunisia": {
+    "name": "Tunisia",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "2W 4D 9L",
+      "win_rate": 0.133,
+      "unbeaten_rate": 0.4,
+      "goals_scored_avg": 0.73,
+      "goals_conceded_avg": 1.6,
+      "clean_sheet_rate": 0.13,
+      "form_string": "LWDLW",
+      "last_match_date": "2022-11-30"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 18,
+      "avg_goals_scored": 0.78,
+      "avg_goals_conceded": 1.44,
+      "avg_goal_diff": -0.67,
+      "max_scored": 3,
+      "max_conceded": 5
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 6,
+      "avg_xg_for": 1.08,
+      "avg_xg_against": 1.9,
+      "xg_overperformance": -0.08,
+      "clinical_rating": 0.92
+    },
+    "pedigree": {
+      "wc_appearances": 6,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Group stage",
+      "recent_wc": "2018: Group stage, 2022: Group stage",
+      "years": [
+        1998,
+        2002,
+        2006,
+        2018,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 35,
+      "pot": 3,
+      "group": "F",
+      "group_position": 4,
+      "opponents": [
+        "Netherlands",
+        "Japan",
+        "Sweden"
+      ],
+      "group_avg_seed": 22.5,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 18,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "Belgium": {
+    "name": "Belgium",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "4W 3D 8L",
+      "win_rate": 0.267,
+      "unbeaten_rate": 0.467,
+      "goals_scored_avg": 0.87,
+      "goals_conceded_avg": 1.07,
+      "clean_sheet_rate": 0.33,
+      "form_string": "LLLLW",
+      "last_match_date": "2025-03-23"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 79,
+      "avg_goals_scored": 1.39,
+      "avg_goals_conceded": 1.32,
+      "avg_goal_diff": 0.08,
+      "max_scored": 6,
+      "max_conceded": 5
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 10,
+      "avg_xg_for": 1.82,
+      "avg_xg_against": 1.33,
+      "xg_overperformance": -0.12,
+      "clinical_rating": 0.93
+    },
+    "pedigree": {
+      "wc_appearances": 14,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Final",
+      "recent_wc": "2018: Group stage, 2022: Group stage",
+      "years": [
+        1998,
+        2002,
+        2014,
+        2018,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 9,
+      "pot": 1,
+      "group": "G",
+      "group_position": 1,
+      "opponents": [
+        "Egypt",
+        "Iran",
+        "New Zealand"
+      ],
+      "group_avg_seed": 24.8,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 79,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "Egypt": {
+    "name": "Egypt",
+    "recent_form": {
+      "available": true,
+      "matches": 7,
+      "record": "0W 2D 5L",
+      "win_rate": 0.0,
+      "unbeaten_rate": 0.286,
+      "goals_scored_avg": 0.71,
+      "goals_conceded_avg": 1.71,
+      "clean_sheet_rate": 0.14,
+      "form_string": "DLLLL",
+      "last_match_date": "2018-06-25"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 7,
+      "avg_goals_scored": 0.71,
+      "avg_goals_conceded": 1.71,
+      "avg_goal_diff": -1.0,
+      "max_scored": 2,
+      "max_conceded": 4
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 3,
+      "avg_xg_for": 0.83,
+      "avg_xg_against": 1.8,
+      "xg_overperformance": -0.17,
+      "clinical_rating": 0.8
+    },
+    "pedigree": {
+      "wc_appearances": 3,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Round of 16",
+      "recent_wc": "2018: Group stage",
+      "years": [
+        1934,
+        1990,
+        2018
+      ]
+    },
+    "group_context": {
+      "seed": 25,
+      "pot": 3,
+      "group": "G",
+      "group_position": 2,
+      "opponents": [
+        "Belgium",
+        "Iran",
+        "New Zealand"
+      ],
+      "group_avg_seed": 24.8,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 7,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "Iran": {
+    "name": "Iran",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "3W 3D 9L",
+      "win_rate": 0.2,
+      "unbeaten_rate": 0.4,
+      "goals_scored_avg": 0.73,
+      "goals_conceded_avg": 1.53,
+      "clean_sheet_rate": 0.2,
+      "form_string": "LDLWL",
+      "last_match_date": "2022-11-29"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 18,
+      "avg_goals_scored": 0.72,
+      "avg_goals_conceded": 1.72,
+      "avg_goal_diff": -1.0,
+      "max_scored": 2,
+      "max_conceded": 6
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 6,
+      "avg_xg_for": 1.05,
+      "avg_xg_against": 1.35,
+      "xg_overperformance": -0.05,
+      "clinical_rating": 0.95
+    },
+    "pedigree": {
+      "wc_appearances": 6,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Group stage",
+      "recent_wc": "2018: Group stage, 2022: Group stage",
+      "years": [
+        1998,
+        2006,
+        2014,
+        2018,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 19,
+      "pot": 2,
+      "group": "G",
+      "group_position": 3,
+      "opponents": [
+        "Belgium",
+        "Egypt",
+        "New Zealand"
+      ],
+      "group_avg_seed": 24.8,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 18,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "New Zealand": {
+    "name": "New Zealand",
+    "recent_form": {
+      "available": true,
+      "matches": 6,
+      "record": "0W 3D 3L",
+      "win_rate": 0.0,
+      "unbeaten_rate": 0.5,
+      "goals_scored_avg": 0.67,
+      "goals_conceded_avg": 2.33,
+      "clean_sheet_rate": 0.17,
+      "form_string": "LLDDD",
+      "last_match_date": "2010-06-24"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 6,
+      "avg_goals_scored": 0.67,
+      "avg_goals_conceded": 2.33,
+      "avg_goal_diff": -1.67,
+      "max_scored": 2,
+      "max_conceded": 5
+    },
+    "xg": {
+      "available": false
+    },
+    "pedigree": {
+      "wc_appearances": 2,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Group stage",
+      "recent_wc": "Did not participate in 2018/2022",
+      "years": [
+        1982,
+        2010
+      ]
+    },
+    "group_context": {
+      "seed": 46,
+      "pot": 4,
+      "group": "G",
+      "group_position": 4,
+      "opponents": [
+        "Belgium",
+        "Egypt",
+        "Iran"
+      ],
+      "group_avg_seed": 24.8,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 6,
+      "has_recent_form": true,
+      "has_xg": false
+    }
+  },
+  "Spain": {
+    "name": "Spain",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "10W 5D 0L",
+      "win_rate": 0.667,
+      "unbeaten_rate": 1.0,
+      "goals_scored_avg": 2.27,
+      "goals_conceded_avg": 1.2,
+      "clean_sheet_rate": 0.27,
+      "form_string": "WDDWD",
+      "last_match_date": "2025-06-08"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 102,
+      "avg_goals_scored": 1.69,
+      "avg_goals_conceded": 1.07,
+      "avg_goal_diff": 0.62,
+      "max_scored": 7,
+      "max_conceded": 6
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 8,
+      "avg_xg_for": 1.79,
+      "avg_xg_against": 0.94,
+      "xg_overperformance": 0.21,
+      "clinical_rating": 1.12
+    },
+    "pedigree": {
+      "wc_appearances": 16,
+      "wc_titles": 1,
+      "wc_finals": 1,
+      "wc_best_round": "Final",
+      "recent_wc": "2018: Group stage, 2022: Group stage",
+      "years": [
+        2006,
+        2010,
+        2014,
+        2018,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 2,
+      "pot": 1,
+      "group": "H",
+      "group_position": 1,
+      "opponents": [
+        "Cape Verde",
+        "Saudi Arabia",
+        "Uruguay"
+      ],
+      "group_avg_seed": 25.8,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 102,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "Cape Verde": {
+    "name": "Cape Verde",
+    "recent_form": {
+      "available": false
+    },
+    "scoring": {
+      "available": false
+    },
+    "xg": {
+      "available": false
+    },
+    "pedigree": {
+      "wc_appearances": 0,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Never qualified",
+      "recent_wc": "Did not participate in 2018/2022",
+      "years": []
+    },
+    "group_context": {
+      "seed": 44,
+      "pot": 4,
+      "group": "H",
+      "group_position": 2,
+      "opponents": [
+        "Spain",
+        "Saudi Arabia",
+        "Uruguay"
+      ],
+      "group_avg_seed": 25.8,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 0,
+      "has_recent_form": false,
+      "has_xg": false
+    }
+  },
+  "Saudi Arabia": {
+    "name": "Saudi Arabia",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "2W 2D 11L",
+      "win_rate": 0.133,
+      "unbeaten_rate": 0.267,
+      "goals_scored_avg": 0.6,
+      "goals_conceded_avg": 2.53,
+      "clean_sheet_rate": 0.0,
+      "form_string": "LWWLL",
+      "last_match_date": "2022-11-30"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 19,
+      "avg_goals_scored": 0.74,
+      "avg_goals_conceded": 2.32,
+      "avg_goal_diff": -1.58,
+      "max_scored": 2,
+      "max_conceded": 8
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 6,
+      "avg_xg_for": 1.0,
+      "avg_xg_against": 1.72,
+      "xg_overperformance": -0.17,
+      "clinical_rating": 0.83
+    },
+    "pedigree": {
+      "wc_appearances": 6,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Round of 16",
+      "recent_wc": "2018: Group stage, 2022: Group stage",
+      "years": [
+        1998,
+        2002,
+        2006,
+        2018,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 41,
+      "pot": 3,
+      "group": "H",
+      "group_position": 3,
+      "opponents": [
+        "Spain",
+        "Cape Verde",
+        "Uruguay"
+      ],
+      "group_avg_seed": 25.8,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 19,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "Uruguay": {
+    "name": "Uruguay",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "7W 2D 6L",
+      "win_rate": 0.467,
+      "unbeaten_rate": 0.6,
+      "goals_scored_avg": 1.2,
+      "goals_conceded_avg": 1.2,
+      "clean_sheet_rate": 0.4,
+      "form_string": "WLDLW",
+      "last_match_date": "2022-12-02"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 59,
+      "avg_goals_scored": 1.51,
+      "avg_goals_conceded": 1.29,
+      "avg_goal_diff": 0.22,
+      "max_scored": 8,
+      "max_conceded": 6
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 8,
+      "avg_xg_for": 1.36,
+      "avg_xg_against": 0.71,
+      "xg_overperformance": -0.24,
+      "clinical_rating": 0.83
+    },
+    "pedigree": {
+      "wc_appearances": 14,
+      "wc_titles": 2,
+      "wc_finals": 2,
+      "wc_best_round": "Final",
+      "recent_wc": "2018: Group stage, 2022: Group stage",
+      "years": [
+        2002,
+        2010,
+        2014,
+        2018,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 16,
+      "pot": 2,
+      "group": "H",
+      "group_position": 4,
+      "opponents": [
+        "Spain",
+        "Cape Verde",
+        "Saudi Arabia"
+      ],
+      "group_avg_seed": 25.8,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 59,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "France": {
+    "name": "France",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "7W 4D 4L",
+      "win_rate": 0.467,
+      "unbeaten_rate": 0.733,
+      "goals_scored_avg": 1.53,
+      "goals_conceded_avg": 1.07,
+      "clean_sheet_rate": 0.47,
+      "form_string": "WLWLW",
+      "last_match_date": "2025-06-08"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 106,
+      "avg_goals_scored": 1.75,
+      "avg_goals_conceded": 1.11,
+      "avg_goal_diff": 0.63,
+      "max_scored": 7,
+      "max_conceded": 5
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 14,
+      "avg_xg_for": 1.64,
+      "avg_xg_against": 1.05,
+      "xg_overperformance": 0.51,
+      "clinical_rating": 1.31
+    },
+    "pedigree": {
+      "wc_appearances": 16,
+      "wc_titles": 2,
+      "wc_finals": 4,
+      "wc_best_round": "Final",
+      "recent_wc": "2018: Group stage, 2022: Group stage",
+      "years": [
+        2006,
+        2010,
+        2014,
+        2018,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 1,
+      "pot": 1,
+      "group": "I",
+      "group_position": 1,
+      "opponents": [
+        "Senegal",
+        "Iraq",
+        "Norway"
+      ],
+      "group_avg_seed": 20.2,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 106,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "Senegal": {
+    "name": "Senegal",
+    "recent_form": {
+      "available": true,
+      "matches": 12,
+      "record": "5W 3D 4L",
+      "win_rate": 0.417,
+      "unbeaten_rate": 0.667,
+      "goals_scored_avg": 1.33,
+      "goals_conceded_avg": 1.42,
+      "clean_sheet_rate": 0.08,
+      "form_string": "LLWWL",
+      "last_match_date": "2022-12-04"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 12,
+      "avg_goals_scored": 1.33,
+      "avg_goals_conceded": 1.42,
+      "avg_goal_diff": -0.08,
+      "max_scored": 3,
+      "max_conceded": 3
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 7,
+      "avg_xg_for": 1.07,
+      "avg_xg_against": 0.8,
+      "xg_overperformance": 0.21,
+      "clinical_rating": 1.2
+    },
+    "pedigree": {
+      "wc_appearances": 3,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Final",
+      "recent_wc": "2018: Group stage, 2022: Group stage",
+      "years": [
+        2002,
+        2018,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 13,
+      "pot": 2,
+      "group": "I",
+      "group_position": 2,
+      "opponents": [
+        "France",
+        "Iraq",
+        "Norway"
+      ],
+      "group_avg_seed": 20.2,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 12,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "Iraq": {
+    "name": "Iraq",
+    "recent_form": {
+      "available": true,
+      "matches": 3,
+      "record": "0W 0D 3L",
+      "win_rate": 0.0,
+      "unbeaten_rate": 0.0,
+      "goals_scored_avg": 0.33,
+      "goals_conceded_avg": 1.33,
+      "clean_sheet_rate": 0.0,
+      "form_string": "LLL",
+      "last_match_date": "1986-06-11"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 3,
+      "avg_goals_scored": 0.33,
+      "avg_goals_conceded": 1.33,
+      "avg_goal_diff": -1.0,
+      "max_scored": 1,
+      "max_conceded": 2
+    },
+    "xg": {
+      "available": false
+    },
+    "pedigree": {
+      "wc_appearances": 1,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Group stage",
+      "recent_wc": "Did not participate in 2018/2022",
+      "years": [
+        1986
+      ]
+    },
+    "group_context": {
+      "seed": 39,
+      "pot": 4,
+      "group": "I",
+      "group_position": 3,
+      "opponents": [
+        "France",
+        "Senegal",
+        "Norway"
+      ],
+      "group_avg_seed": 20.2,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 3,
+      "has_recent_form": false,
+      "has_xg": false
+    }
+  },
+  "Norway": {
+    "name": "Norway",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "8W 3D 4L",
+      "win_rate": 0.533,
+      "unbeaten_rate": 0.733,
+      "goals_scored_avg": 1.67,
+      "goals_conceded_avg": 1.13,
+      "clean_sheet_rate": 0.33,
+      "form_string": "WWLWW",
+      "last_match_date": "2024-11-17"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 20,
+      "avg_goals_scored": 1.45,
+      "avg_goals_conceded": 1.1,
+      "avg_goal_diff": 0.35,
+      "max_scored": 5,
+      "max_conceded": 5
+    },
+    "xg": {
+      "available": false
+    },
+    "pedigree": {
+      "wc_appearances": 3,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Round of 16",
+      "recent_wc": "Did not participate in 2018/2022",
+      "years": [
+        1938,
+        1994,
+        1998
+      ]
+    },
+    "group_context": {
+      "seed": 28,
+      "pot": 3,
+      "group": "I",
+      "group_position": 4,
+      "opponents": [
+        "France",
+        "Senegal",
+        "Iraq"
+      ],
+      "group_avg_seed": 20.2,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 20,
+      "has_recent_form": true,
+      "has_xg": false
+    }
+  },
+  "Argentina": {
+    "name": "Argentina",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "7W 4D 4L",
+      "win_rate": 0.467,
+      "unbeaten_rate": 0.733,
+      "goals_scored_avg": 1.53,
+      "goals_conceded_avg": 1.2,
+      "clean_sheet_rate": 0.4,
+      "form_string": "WWDWD",
+      "last_match_date": "2022-12-18"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 88,
+      "avg_goals_scored": 1.73,
+      "avg_goals_conceded": 1.15,
+      "avg_goal_diff": 0.58,
+      "max_scored": 6,
+      "max_conceded": 6
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 11,
+      "avg_xg_for": 1.82,
+      "avg_xg_against": 1.01,
+      "xg_overperformance": 0.09,
+      "clinical_rating": 1.05
+    },
+    "pedigree": {
+      "wc_appearances": 18,
+      "wc_titles": 3,
+      "wc_finals": 6,
+      "wc_best_round": "Final",
+      "recent_wc": "2018: Group stage, 2022: Group stage",
+      "years": [
+        2006,
+        2010,
+        2014,
+        2018,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 3,
+      "pot": 1,
+      "group": "J",
+      "group_position": 1,
+      "opponents": [
+        "Algeria",
+        "Austria",
+        "Jordan"
+      ],
+      "group_avg_seed": 23.2,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 88,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "Algeria": {
+    "name": "Algeria",
+    "recent_form": {
+      "available": true,
+      "matches": 13,
+      "record": "3W 3D 7L",
+      "win_rate": 0.231,
+      "unbeaten_rate": 0.462,
+      "goals_scored_avg": 1.0,
+      "goals_conceded_avg": 1.46,
+      "clean_sheet_rate": 0.08,
+      "form_string": "LLWDL",
+      "last_match_date": "2014-06-30"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 13,
+      "avg_goals_scored": 1.0,
+      "avg_goals_conceded": 1.46,
+      "avg_goal_diff": -0.46,
+      "max_scored": 4,
+      "max_conceded": 3
+    },
+    "xg": {
+      "available": false
+    },
+    "pedigree": {
+      "wc_appearances": 4,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Round of 16",
+      "recent_wc": "Did not participate in 2018/2022",
+      "years": [
+        1982,
+        1986,
+        2010,
+        2014
+      ]
+    },
+    "group_context": {
+      "seed": 26,
+      "pot": 3,
+      "group": "J",
+      "group_position": 2,
+      "opponents": [
+        "Argentina",
+        "Austria",
+        "Jordan"
+      ],
+      "group_avg_seed": 23.2,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 13,
+      "has_recent_form": true,
+      "has_xg": false
+    }
+  },
+  "Austria": {
+    "name": "Austria",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "5W 3D 7L",
+      "win_rate": 0.333,
+      "unbeaten_rate": 0.533,
+      "goals_scored_avg": 1.53,
+      "goals_conceded_avg": 1.4,
+      "clean_sheet_rate": 0.13,
+      "form_string": "WWDDL",
+      "last_match_date": "2025-03-23"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 54,
+      "avg_goals_scored": 1.41,
+      "avg_goals_conceded": 1.44,
+      "avg_goal_diff": -0.04,
+      "max_scored": 7,
+      "max_conceded": 6
+    },
+    "xg": {
+      "available": false
+    },
+    "pedigree": {
+      "wc_appearances": 7,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Final",
+      "recent_wc": "Did not participate in 2018/2022",
+      "years": [
+        1958,
+        1978,
+        1982,
+        1990,
+        1998
+      ]
+    },
+    "group_context": {
+      "seed": 22,
+      "pot": 2,
+      "group": "J",
+      "group_position": 3,
+      "opponents": [
+        "Argentina",
+        "Algeria",
+        "Jordan"
+      ],
+      "group_avg_seed": 23.2,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 54,
+      "has_recent_form": true,
+      "has_xg": false
+    }
+  },
+  "Jordan": {
+    "name": "Jordan",
+    "recent_form": {
+      "available": false
+    },
+    "scoring": {
+      "available": false
+    },
+    "xg": {
+      "available": false
+    },
+    "pedigree": {
+      "wc_appearances": 0,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Never qualified",
+      "recent_wc": "Did not participate in 2018/2022",
+      "years": []
+    },
+    "group_context": {
+      "seed": 42,
+      "pot": 4,
+      "group": "J",
+      "group_position": 4,
+      "opponents": [
+        "Argentina",
+        "Algeria",
+        "Austria"
+      ],
+      "group_avg_seed": 23.2,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 0,
+      "has_recent_form": false,
+      "has_xg": false
+    }
+  },
+  "Portugal": {
+    "name": "Portugal",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "8W 5D 2L",
+      "win_rate": 0.533,
+      "unbeaten_rate": 0.867,
+      "goals_scored_avg": 1.67,
+      "goals_conceded_avg": 0.93,
+      "clean_sheet_rate": 0.27,
+      "form_string": "DLWWD",
+      "last_match_date": "2025-06-08"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 67,
+      "avg_goals_scored": 1.66,
+      "avg_goals_conceded": 1.04,
+      "avg_goal_diff": 0.61,
+      "max_scored": 7,
+      "max_conceded": 4
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 9,
+      "avg_xg_for": 1.39,
+      "avg_xg_against": 1.22,
+      "xg_overperformance": 0.61,
+      "clinical_rating": 1.44
+    },
+    "pedigree": {
+      "wc_appearances": 8,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Final",
+      "recent_wc": "2018: Group stage, 2022: Group stage",
+      "years": [
+        2006,
+        2010,
+        2014,
+        2018,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 5,
+      "pot": 1,
+      "group": "K",
+      "group_position": 1,
+      "opponents": [
+        "DR Congo",
+        "Uzbekistan",
+        "Colombia"
+      ],
+      "group_avg_seed": 22.5,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 67,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "DR Congo": {
+    "name": "DR Congo",
+    "recent_form": {
+      "available": true,
+      "matches": 3,
+      "record": "0W 0D 3L",
+      "win_rate": 0.0,
+      "unbeaten_rate": 0.0,
+      "goals_scored_avg": 0.0,
+      "goals_conceded_avg": 4.67,
+      "clean_sheet_rate": 0.0,
+      "form_string": "LLL",
+      "last_match_date": "1974-06-22"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 3,
+      "avg_goals_scored": 0.0,
+      "avg_goals_conceded": 4.67,
+      "avg_goal_diff": -4.67,
+      "max_scored": 0,
+      "max_conceded": 9
+    },
+    "xg": {
+      "available": false
+    },
+    "pedigree": {
+      "wc_appearances": 1,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Never qualified",
+      "recent_wc": "Did not participate in 2018/2022",
+      "years": [
+        1974
+      ]
+    },
+    "group_context": {
+      "seed": 36,
+      "pot": 4,
+      "group": "K",
+      "group_position": 2,
+      "opponents": [
+        "Portugal",
+        "Uzbekistan",
+        "Colombia"
+      ],
+      "group_avg_seed": 22.5,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 3,
+      "has_recent_form": false,
+      "has_xg": false
+    }
+  },
+  "Uzbekistan": {
+    "name": "Uzbekistan",
+    "recent_form": {
+      "available": false
+    },
+    "scoring": {
+      "available": false
+    },
+    "xg": {
+      "available": false
+    },
+    "pedigree": {
+      "wc_appearances": 0,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Never qualified",
+      "recent_wc": "Did not participate in 2018/2022",
+      "years": []
+    },
+    "group_context": {
+      "seed": 37,
+      "pot": 3,
+      "group": "K",
+      "group_position": 3,
+      "opponents": [
+        "Portugal",
+        "DR Congo",
+        "Colombia"
+      ],
+      "group_avg_seed": 22.5,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 0,
+      "has_recent_form": false,
+      "has_xg": false
+    }
+  },
+  "Colombia": {
+    "name": "Colombia",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "8W 1D 6L",
+      "win_rate": 0.533,
+      "unbeaten_rate": 0.6,
+      "goals_scored_avg": 1.53,
+      "goals_conceded_avg": 1.0,
+      "clean_sheet_rate": 0.4,
+      "form_string": "LLWWD",
+      "last_match_date": "2018-07-03"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 22,
+      "avg_goals_scored": 1.45,
+      "avg_goals_conceded": 1.36,
+      "avg_goal_diff": 0.09,
+      "max_scored": 4,
+      "max_conceded": 5
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 4,
+      "avg_xg_for": 1.0,
+      "avg_xg_against": 1.43,
+      "xg_overperformance": 0.5,
+      "clinical_rating": 1.5
+    },
+    "pedigree": {
+      "wc_appearances": 6,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Final",
+      "recent_wc": "2018: Group stage",
+      "years": [
+        1990,
+        1994,
+        1998,
+        2014,
+        2018
+      ]
+    },
+    "group_context": {
+      "seed": 12,
+      "pot": 2,
+      "group": "K",
+      "group_position": 4,
+      "opponents": [
+        "Portugal",
+        "DR Congo",
+        "Uzbekistan"
+      ],
+      "group_avg_seed": 22.5,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 22,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "England": {
+    "name": "England",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "8W 4D 3L",
+      "win_rate": 0.533,
+      "unbeaten_rate": 0.8,
+      "goals_scored_avg": 1.8,
+      "goals_conceded_avg": 0.73,
+      "clean_sheet_rate": 0.47,
+      "form_string": "WLWWW",
+      "last_match_date": "2024-11-17"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 104,
+      "avg_goals_scored": 1.39,
+      "avg_goals_conceded": 0.89,
+      "avg_goal_diff": 0.5,
+      "max_scored": 6,
+      "max_conceded": 4
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 12,
+      "avg_xg_for": 1.66,
+      "avg_xg_against": 0.97,
+      "xg_overperformance": 0.43,
+      "clinical_rating": 1.26
+    },
+    "pedigree": {
+      "wc_appearances": 16,
+      "wc_titles": 1,
+      "wc_finals": 1,
+      "wc_best_round": "Final",
+      "recent_wc": "2018: Group stage, 2022: Group stage",
+      "years": [
+        2006,
+        2010,
+        2014,
+        2018,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 4,
+      "pot": 1,
+      "group": "L",
+      "group_position": 1,
+      "opponents": [
+        "Croatia",
+        "Ghana",
+        "Panama"
+      ],
+      "group_avg_seed": 23.0,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 104,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "Croatia": {
+    "name": "Croatia",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "4W 6D 5L",
+      "win_rate": 0.267,
+      "unbeaten_rate": 0.667,
+      "goals_scored_avg": 1.13,
+      "goals_conceded_avg": 1.47,
+      "clean_sheet_rate": 0.2,
+      "form_string": "DLDWL",
+      "last_match_date": "2025-03-23"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 57,
+      "avg_goals_scored": 1.37,
+      "avg_goals_conceded": 1.16,
+      "avg_goal_diff": 0.21,
+      "max_scored": 4,
+      "max_conceded": 4
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 14,
+      "avg_xg_for": 1.29,
+      "avg_xg_against": 1.34,
+      "xg_overperformance": 0.28,
+      "clinical_rating": 1.22
+    },
+    "pedigree": {
+      "wc_appearances": 6,
+      "wc_titles": 0,
+      "wc_finals": 1,
+      "wc_best_round": "Final",
+      "recent_wc": "2018: Group stage, 2022: Group stage",
+      "years": [
+        2002,
+        2006,
+        2014,
+        2018,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 11,
+      "pot": 2,
+      "group": "L",
+      "group_position": 2,
+      "opponents": [
+        "England",
+        "Ghana",
+        "Panama"
+      ],
+      "group_avg_seed": 23.0,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 57,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "Ghana": {
+    "name": "Ghana",
+    "recent_form": {
+      "available": true,
+      "matches": 15,
+      "record": "5W 3D 7L",
+      "win_rate": 0.333,
+      "unbeaten_rate": 0.533,
+      "goals_scored_avg": 1.2,
+      "goals_conceded_avg": 1.53,
+      "clean_sheet_rate": 0.13,
+      "form_string": "DLLWL",
+      "last_match_date": "2022-12-02"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 15,
+      "avg_goals_scored": 1.2,
+      "avg_goals_conceded": 1.53,
+      "avg_goal_diff": -0.33,
+      "max_scored": 3,
+      "max_conceded": 3
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 3,
+      "avg_xg_for": 1.37,
+      "avg_xg_against": 1.87,
+      "xg_overperformance": 0.3,
+      "clinical_rating": 1.22
+    },
+    "pedigree": {
+      "wc_appearances": 4,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Final",
+      "recent_wc": "2022: Group stage",
+      "years": [
+        2006,
+        2010,
+        2014,
+        2022
+      ]
+    },
+    "group_context": {
+      "seed": 48,
+      "pot": 4,
+      "group": "L",
+      "group_position": 3,
+      "opponents": [
+        "England",
+        "Croatia",
+        "Panama"
+      ],
+      "group_avg_seed": 23.0,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 15,
+      "has_recent_form": true,
+      "has_xg": true
+    }
+  },
+  "Panama": {
+    "name": "Panama",
+    "recent_form": {
+      "available": true,
+      "matches": 3,
+      "record": "0W 0D 3L",
+      "win_rate": 0.0,
+      "unbeaten_rate": 0.0,
+      "goals_scored_avg": 0.67,
+      "goals_conceded_avg": 3.67,
+      "clean_sheet_rate": 0.0,
+      "form_string": "LLL",
+      "last_match_date": "2018-06-28"
+    },
+    "scoring": {
+      "available": true,
+      "total_matches": 3,
+      "avg_goals_scored": 0.67,
+      "avg_goals_conceded": 3.67,
+      "avg_goal_diff": -3.0,
+      "max_scored": 1,
+      "max_conceded": 6
+    },
+    "xg": {
+      "available": true,
+      "matches_with_xg": 3,
+      "avg_xg_for": 0.73,
+      "avg_xg_against": 2.3,
+      "xg_overperformance": -0.07,
+      "clinical_rating": 0.91
+    },
+    "pedigree": {
+      "wc_appearances": 1,
+      "wc_titles": 0,
+      "wc_finals": 0,
+      "wc_best_round": "Group stage",
+      "recent_wc": "2018: Group stage",
+      "years": [
+        2018
+      ]
+    },
+    "group_context": {
+      "seed": 29,
+      "pot": 3,
+      "group": "L",
+      "group_position": 4,
+      "opponents": [
+        "England",
+        "Croatia",
+        "Ghana"
+      ],
+      "group_avg_seed": 23.0,
+      "is_host": false,
+      "group_matches": 3
+    },
+    "data_quality": {
+      "total_matches": 3,
+      "has_recent_form": false,
+      "has_xg": true
+    }
+  }
+}
